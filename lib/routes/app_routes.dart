@@ -1,6 +1,6 @@
-// Aa file ma app ni badhi screens na route (URL) naam che
 abstract class AppRoutes {
-  static const main = '/';
+  static const login = '/login';
+  static const signup = '/signup';
   static const home = '/home';
   static const workouts = '/workouts';
   static const progress = '/progress';
